@@ -1,0 +1,7 @@
+<resources>
+    <color name="purple_500">#6200EE</color>
+    <style name="Theme.SOAPCompteApp" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">#3700B3</item>
+    </style>
+</resources>
